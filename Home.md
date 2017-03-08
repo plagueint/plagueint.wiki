@@ -1,2 +1,3 @@
-Welcome to the plagueint wiki!
+Welcome to Plagueint wiki!
 
+Access git manual
