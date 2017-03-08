@@ -1,9 +1,11 @@
 # Implémentation des menus et évènements
 
 ## Menus
-### Première idée : Dans un premier temps, l'utilisateur utilise le menu pour importer ou créer une maladie, et ensuite modifier les paramètres s'il  le souhaite. En fait dans la partie création d'une maladie, on importe un modèle par défaut qui correspond à la modélisation que l'utilisateur choisit. Puis on lui laisse modifier la maladie.
+### Première idée
+Dans un premier temps, l'utilisateur utilise le menu pour importer ou créer une maladie, et ensuite modifier les paramètres s'il  le souhaite. En fait dans la partie création d'une maladie, on importe un modèle par défaut qui correspond à la modélisation que l'utilisateur choisit. Puis on lui laisse modifier la maladie.
 
-### Deuxième idée : Comme on doit implémenter des évènements qui se déroulent pendant la simulation, et que ces évènements peuvent être des modifications des paramètres de la maladie (taux de contamination, ...) et également les status des frontières et les populations des pays, etc ; on se rend compte que l'initalisation d'une maladie par l'utilisateur à travers les menus sont égalements des changements, donc des évènements, qui sont particuliers puisqu'ils interviennent avant que la simulation n'ai réellement commencé : ces évènements s'appliquent à l'instant t=0, avant même que les équations de propagations et les flux de personnes entre les cellules soient prises en compte.
+### Deuxième idée
+Comme on doit implémenter des évènements qui se déroulent pendant la simulation, et que ces évènements peuvent être des modifications des paramètres de la maladie (taux de contamination, ...) et également les status des frontières et les populations des pays, etc ; on se rend compte que l'initalisation d'une maladie par l'utilisateur à travers les menus sont égalements des changements, donc des évènements, qui sont particuliers puisqu'ils interviennent avant que la simulation n'ai réellement commencé : ces évènements s'appliquent à l'instant t=0, avant même que les équations de propagations et les flux de personnes entre les cellules soient prises en compte.
 
 Pour cela on doit implémenter des menus (qui ne sont en fait que des switch pour appeler les bonnes méthodes) de façon à ce qu'il permettent le traitement des entrées utilisateur et des évènements.
 
