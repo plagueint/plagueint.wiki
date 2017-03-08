@@ -1,4 +1,4 @@
-#Créer un dépôt avec git init pour chaque projet, puis placer les codes dans le même dossier que le .git. Attention il faut absolument faire commit car git crée une branche mais
+* Créer un dépôt avec git init pour chaque projet, puis placer les codes dans le même dossier que le .git. Attention il faut absolument faire commit car git crée une branche mais
 #origin est un alias pointant vers le serveur
 * Configurer git: git config --(option)
 #par défaut git config configure pour le dépôt (local), on peut configurer en global avec --global
