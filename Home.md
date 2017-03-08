@@ -1,3 +1,3 @@
-Welcome to Plagueint wiki!
+# Welcome to Plagueint wiki!
 
-Access [Git Manual](https://github.com/plagueint/plagueint/wiki/Manuel-Git)
+* Access [Git Manual](https://github.com/plagueint/plagueint/wiki/Manuel-Git)
