@@ -6,4 +6,4 @@
 
 ##  Annexes :
 * Access our own [Git Manual](https://github.com/plagueint/plagueint/wiki/Manuel-Git)
-* Bibliography
+* [Bibliography](https://github.com/plagueint/plagueint/wiki/Bibliography
