@@ -10,5 +10,4 @@ Comme on doit implémenter des évènements qui se déroulent pendant la simulat
 Pour cela on doit implémenter des menus (qui ne sont en fait que des switch pour appeler les bonnes méthodes) de façon à ce qu'il permettent le traitement des entrées utilisateur et des évènements.
 
 ## Évènements
-
-
+We choose to represent events by a name, a timestamp and parameters which are stored in a hashtable and allow us to call getters and setters with those parameters. The name is a representation of the menu entries to follow to retrieve the right function (setters mainly) and then call them on the instance of model we have (the question of the abstract proprety of GenericModel is still in suspend).
