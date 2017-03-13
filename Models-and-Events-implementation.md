@@ -11,3 +11,5 @@ Pour cela on doit implémenter des menus (qui ne sont en fait que des switch pou
 
 ## Évènements
 We choose to represent events by a name, a timestamp and parameters which are stored in a hashtable and allow us to call getters and setters with those parameters. The name is a representation of the menu entries to follow (ex : 1;2;France;2;10000) to retrieve the right function (setters mainly) and then call them on the instance of model we have (the question of the abstract proprety of GenericModel is still in suspend).
+
+Events are stored in a [PriorityQueue](https://docs.oracle.com/javase/8/docs/api/java/util/PriorityQueue.html) and of course the priority is the time of execution, the comparator is the natural comparator on double (as we use time a discrete time representation)
