@@ -1,2 +1,3 @@
 # Plagueint Bibliography
-* [World Data Bank](http://data.worldbank.org/), world population data since 1960, consultation le 08/03/2017, http://data.worldbank.org/
+* [World Data Bank](http://data.worldbank.org/), world population data since 1960, consulted at 03/08/2017, http://data.worldbank.org/
+* [World Countries](https://mledoze.github.io/countries/), world countries description, consulted at 03/13/2017, https://mledoze.github.io/countries/
